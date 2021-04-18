@@ -5,8 +5,7 @@
 
 1. [第五周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC%E4%BA%94%E5%91%A8%E7%AC%AC%E4%B8%89%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 2. [第六周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC6%E5%91%A8%E7%AC%AC3%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
-
----
+3. [第七周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC6%E5%91%A8%E7%AC%AC3%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 
 + [需求规格说明](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%E5%AD%90%E7%B3%BB%E7%BB%9F%E9%9C%80%E6%B1%82%E8%A7%84%E6%A0%BC%E8%AF%B4%E6%98%8E)
 
