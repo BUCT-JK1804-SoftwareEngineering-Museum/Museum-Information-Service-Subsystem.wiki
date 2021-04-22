@@ -5,6 +5,7 @@
 
 1. [第五周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC%E4%BA%94%E5%91%A8%E7%AC%AC%E4%B8%89%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 2. [第六周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC6%E5%91%A8%E7%AC%AC3%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
+3. 第八周
 
 ---
 
