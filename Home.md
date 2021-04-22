@@ -8,7 +8,7 @@
 
 3. [第七周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC7%E5%91%A8%E7%AC%AC3%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 
-4.[第八周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC8%E5%91%A8%E7%AC%AC3%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
+4. [第八周周记](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E7%AC%AC8%E5%91%A8%E7%AC%AC3%E5%B0%8F%E7%BB%84%E5%91%A8%E8%AE%B0)
 
 ---
 
