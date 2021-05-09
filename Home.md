@@ -21,7 +21,8 @@
 ---
 + [项目管理计划](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%E5%AD%90%E7%B3%BB%E7%BB%9F%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E8%AE%A1%E5%88%92)
 ---
- + 设计报告
+ + [设计报告](https://github.com/BUCT-JK1804-SoftwareEngineering-Museum/Museum-Information-Service-Subsystem/wiki/%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%E5%AD%90%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E6%8A%A5%E5%91%8A)
+---
  + 测试报告
  + 用户使用手册
  + 资源使用反馈
